@@ -30,6 +30,25 @@ import imgAdvaithNair from "../../assets/teamMembers/advaith-nair.png";
 import imgKateLock from "../../assets/teamMembers/kate-lock.png";
 import imgYasmineTsan from "../../assets/teamMembers/yasmine-tsan.png";
 import imgNicoCampanell from "../../assets/teamMembers/nico-campanell.png";
+import imgAarivModi from "../../assets/teamMembers/aariv-modi.png";
+import imgSherryChen from "../../assets/teamMembers/sherry-chen.png";
+import imgRogerWang from "../../assets/teamMembers/roger-wang.png";
+import imgRobertSchnurr from "../../assets/teamMembers/robert-schnurr.png";
+import imgDalanKamau from "../../assets/teamMembers/dalan-kamau.png";
+import imgEdwinFeng from "../../assets/teamMembers/edwin-feng.png";
+import imgSahasraDavuluri from "../../assets/teamMembers/sahasra-davuluri.png";
+import imgAzzyTang from "../../assets/teamMembers/azzy-tang.png";
+import imgNachiketBidarkundi from "../../assets/teamMembers/nachiket-bidarkundi.png";
+import imgAnirudhRao from "../../assets/teamMembers/anirudh-rao.png";
+import imgChristinaWatt from "../../assets/teamMembers/christina-watt.png";
+import imgAbigailXin from "../../assets/teamMembers/abigail-xin.png";
+import imgRoseNguyen from "../../assets/teamMembers/rose-nguyen.png";
+import imgHannyNgo from "../../assets/teamMembers/hanny-ngo.png";
+import imgVivianPang from "../../assets/teamMembers/vivian-pang.png";
+import imgJessicaXu from "../../assets/teamMembers/jessica-xu.png";
+import imgDevSinharoy from "../../assets/teamMembers/dev-sinharoy.png";
+import imgJacobGeorge from "../../assets/teamMembers/jacob-george.png";
+import imgShailaTandon from "../../assets/teamMembers/shaila-tandon.png";
 import imgDrishtiGupta from "../../assets/MemberPictures/Drishti Gupta - Product Fellow.jpg";
 import imgIyanSonesra from "../../assets/MemberPictures/Iyan Sonesra - Product Fellow.png";
 import imgStephanieXia from "../../assets/MemberPictures/Stephanie Xia - Corporate Director, Product Lead.jpg";
@@ -88,6 +107,10 @@ const teamData = {
     { name: "Vaishnuv Thiagarajan", role: "President", fellowship: "Product Fellow", image: imgVaishnuvThiagarajan },
     { name: "Venkat Sundaram", role: "Product Director", image: imgVenkatSundaram },
     { name: "Vickie Hu", role: "Projects Director", fellowship: "Product Fellow", image: imgVickieHu },
+    { name: "Jessica Xu", role: "Product New Fellow", image: imgJessicaXu },
+    { name: "Dev Sinharoy", role: "Product New Fellow", image: imgDevSinharoy },
+    { name: "Jacob George", role: "Product New Fellow", image: imgJacobGeorge },
+    { name: "Shaila Tandon", role: "Product New Fellow", image: imgShailaTandon },
   ],
   Design: [
     { name: "Lotus Pascale", role: "Design Lead", image: imgLotusPascale, imagePosition: "center 30%" },
@@ -99,6 +122,11 @@ const teamData = {
     { name: "Autumn Yeats", role: "Design Fellow", image: imgAutumnYeats, imagePosition: "center 35%" },
     { name: "Nikitha Kumar", role: "Marketing Director", fellowship: "Design Fellow", image: imgNikithaKumar },
     { name: "Nico Campanell", role: "Design Fellow", image: imgNicoCampanell },
+    { name: "Christina Watt", role: "Design New Fellow", image: imgChristinaWatt },
+    { name: "Abigail Xin", role: "Design New Fellow", image: imgAbigailXin },
+    { name: "Rose Nguyen", role: "Design New Fellow", image: imgRoseNguyen },
+    { name: "Hanny Ngo", role: "Design New Fellow", image: imgHannyNgo },
+    { name: "Vivian Pang", role: "Design New Fellow", image: imgVivianPang },
   ],
   Engineering: [
     { name: "Jenna Lee", role: "Engineering Lead", image: imgJennaLee },
@@ -124,6 +152,16 @@ const teamData = {
     { name: "Shivansh Nikhra", role: "Engineering Fellow", image: imgShivanshNikhra, imagePosition: "center 35%" },
     { name: "Evan Kuo", role: "Engineering Fellow", image: imgEvanKuo },
     { name: "Aarushi Lakhi", role: "Engineering Fellow", image: imgAarushiLakhi },
+    { name: "Aariv Modi", role: "Engineering New Fellow", image: imgAarivModi },
+    { name: "Sherry Chen", role: "Engineering New Fellow", image: imgSherryChen },
+    { name: "Roger Wang", role: "Engineering New Fellow", image: imgRogerWang },
+    { name: "Robert Schnurr", role: "Engineering New Fellow", image: imgRobertSchnurr },
+    { name: "Dalan Kamau", role: "Engineering New Fellow", image: imgDalanKamau },
+    { name: "Edwin Feng", role: "Engineering New Fellow", image: imgEdwinFeng },
+    { name: "Sahasra Davuluri", role: "Engineering New Fellow", image: imgSahasraDavuluri },
+    { name: "Azzy Tang", role: "Engineering New Fellow", image: imgAzzyTang },
+    { name: "Nachiket Bidarkundi", role: "Engineering New Fellow", image: imgNachiketBidarkundi },
+    { name: "Anirudh Rao", role: "Engineering New Fellow", image: imgAnirudhRao },
   ],
 };
 
