@@ -32,6 +32,7 @@ import imgPartnerLogo6 from "../../assets/partnerIcons/partner-logo-6.png";
 import imgPartnerLogo7 from "../../assets/partnerIcons/partner-logo-7.png";
 import imgPartnerLogo8 from "../../assets/partnerIcons/partner-logo-8.png";
 import imgPartnerLogoCitadel from "../../assets/partnerIcons/partner-logo-citadel.png";
+import imgPartnerLogoCognition from "../../assets/partnerIcons/partner-logo-cognition.png";
 import imgPartnerLogoServiceNow from "../../assets/partnerIcons/partner-logo-servicenow.png";
 
 import iconTalent from "../../assets/aboutIcons/icon-talent.svg";
@@ -1095,6 +1096,12 @@ function SponsorsPage() {
               "&.partnership-logo--brighter:hover": {
                 filter: "grayscale(0) brightness(1.4)",
               },
+              "&.partnership-logo--light": {
+                filter: "grayscale(1) brightness(0.72)",
+              },
+              "&.partnership-logo--light:hover": {
+                filter: "none",
+              },
               "&.partnership-logo--invert-black": {
                 filter: "grayscale(1) invert(1)",
                 padding: "12px 16px",
@@ -1112,8 +1119,9 @@ function SponsorsPage() {
         >
           {/* Row 1 */}
           <Box sx={{ display: "flex", gap: { xs: "30px", md: "60px" }, alignItems: "center", flexWrap: "wrap", justifyContent: "center", width: "100%" }}>
-            <Box className="partnership-logo--brighter" component={motion.img} src={imgPartnerLogoCitadel} whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} sx={{ width: { xs: "220px", md: "360px" }, maxWidth: "100%", cursor: "pointer" }} />
-            <Box className="partnership-logo--dim" component={motion.img} src={imgPartnerLogoServiceNow} whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} sx={{ width: { xs: "180px", md: "280px" }, maxWidth: "100%", cursor: "pointer" }} />
+            <Box className="partnership-logo--brighter" component={motion.img} src={imgPartnerLogoCitadel} alt="Citadel and Citadel Securities" whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} sx={{ width: { xs: "240px", md: "340px" }, maxWidth: "100%", cursor: "pointer" }} />
+            <Box className="partnership-logo--light" component={motion.img} src={imgPartnerLogoCognition} alt="Cognition" whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} sx={{ width: { xs: "200px", md: "280px" }, maxWidth: "100%", cursor: "pointer" }} />
+            <Box className="partnership-logo--dim" component={motion.img} src={imgPartnerLogoServiceNow} whileHover={{ scale: 1.05, transition: { duration: 0.2 } }} sx={{ width: { xs: "180px", md: "260px" }, maxWidth: "100%", cursor: "pointer" }} />
           </Box>
           {/* Row 2 */}
           <Box sx={{ display: "flex", gap: { xs: "30px", md: "60px" }, alignItems: "center", flexWrap: { xs: "wrap", md: "nowrap" }, justifyContent: "center", width: "100%" }}>

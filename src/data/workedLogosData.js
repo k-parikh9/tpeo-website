@@ -5,6 +5,7 @@ import logo5 from "../assets/workedLogos/logo_5.png";
 import logo6 from "../assets/workedLogos/logo_6.png";
 import logo7 from "../assets/workedLogos/logo_7.png";
 import logo8 from "../assets/workedLogos/logo_8.png";
+import logoCognition from "../assets/workedLogos/logo_47.png";
 import logo9 from "../assets/workedLogos/logo_9.png";
 import logo10 from "../assets/workedLogos/logo_10.png";
 import logo11 from "../assets/workedLogos/logo_11.png";
@@ -52,6 +53,7 @@ export const logoUrls = [
   logo6, // salesforce
   logo7, // snowflake
   logo8, // citadel
+  logoCognition, // cognition
   logo9, // atlassian
   logo10, // databricks
   logo11, // intuit
@@ -94,4 +96,17 @@ export const logoUrls = [
 
 export const logoScaleOverrides = {
   [logo10]: 1.85,
+};
+
+// Dark navy lockup needs the same lift the partnership row uses,
+// otherwise it sits much dimmer than the other wordmarks.
+export const logoFilterOverrides = {
+  [logo8]: {
+    rest: "grayscale(1) brightness(2.8) contrast(1.05)",
+    hover: "brightness(1.4)",
+  },
+  [logoCognition]: {
+    rest: "grayscale(1) brightness(0.72)",
+    hover: "none",
+  },
 };

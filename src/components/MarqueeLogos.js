@@ -1,10 +1,13 @@
 import React from "react";
 import { Box } from "@mui/material";
 import { motion } from "framer-motion";
-import { logoUrls, logoScaleOverrides } from "../data/workedLogosData";
+import { logoUrls, logoScaleOverrides, logoFilterOverrides } from "../data/workedLogosData";
 
 const LogoItem = ({ logo }) => {
   const scale = logoScaleOverrides[logo] ?? 1;
+  const filters = logoFilterOverrides[logo];
+  const restFilter = filters?.rest ?? "grayscale(1) brightness(1.55) contrast(1.08)";
+  const hoverFilter = filters?.hover ?? "none";
 
   return (
   <Box
@@ -26,12 +29,12 @@ const LogoItem = ({ logo }) => {
         maxWidth: "100%",
         maxHeight: "100%",
         objectFit: "contain",
-        filter: "grayscale(1) brightness(1.55) contrast(1.08)",
+        filter: restFilter,
         opacity: 0.92,
         transform: scale !== 1 ? `scale(${scale})` : "none",
         transition: "filter 0.3s ease, opacity 0.3s ease, transform 0.3s ease",
         "&:hover": {
-          filter: "none",
+          filter: hoverFilter,
           opacity: 1,
           transform: scale !== 1 ? `scale(${scale * 1.08})` : "scale(1.08)",
         },

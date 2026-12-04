@@ -46,6 +46,7 @@ import imgRoseNguyen from "../../assets/teamMembers/rose-nguyen.png";
 import imgHannyNgo from "../../assets/teamMembers/hanny-ngo.png";
 import imgVivianPang from "../../assets/teamMembers/vivian-pang.png";
 import imgJessicaXu from "../../assets/teamMembers/jessica-xu.png";
+import imgEvanLe from "../../assets/teamMembers/evan-le.jpg";
 import imgDevSinharoy from "../../assets/teamMembers/dev-sinharoy.png";
 import imgJacobGeorge from "../../assets/teamMembers/jacob-george.png";
 import imgShailaTandon from "../../assets/teamMembers/shaila-tandon.png";
@@ -111,6 +112,7 @@ const teamData = {
     { name: "Dev Sinharoy", role: "Product New Fellow", image: imgDevSinharoy },
     { name: "Jacob George", role: "Product New Fellow", image: imgJacobGeorge },
     { name: "Shaila Tandon", role: "Product New Fellow", image: imgShailaTandon },
+    { name: "Evan Le", role: "Product New Fellow", image: imgEvanLe },
   ],
   Design: [
     { name: "Lotus Pascale", role: "Design Lead", image: imgLotusPascale, imagePosition: "center 30%" },
